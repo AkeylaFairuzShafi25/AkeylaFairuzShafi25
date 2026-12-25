@@ -175,6 +175,18 @@ A collaborative project exploring sitting posture classification using machine l
 ---
 
 <h2>
+  <img src="https://img.shields.io/badge/%E2%9C%A6%20ACTIVITY%20GRAPH-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
+</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkeylaFairuzShafi25&bg_color=0B132B&color=C9D1D9&line=00BFA6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+
+</div>
+
+---
+
+<h2>
   <img src="https://img.shields.io/badge/%E2%9C%A6%20CONTRIBUTION%20ACTIVITY-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
 </h2>
 
