@@ -180,7 +180,8 @@ A collaborative project exploring sitting posture classification using machine l
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkeylaFairuzShafi25&bg_color=0B132B&color=C9D1D9&line=00BFA6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AkeylaFairuzShafi25&bg_color=0B132B&color=C9D1D9&line=00BFA6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+
 
 </div>
 
