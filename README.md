@@ -266,9 +266,9 @@ R · Markov Chain · Stochastic Modeling
 
 <td width="50%" valign="top">
 
-<a href="https://github.com/AkeylaFairuzShafi25/MLOps"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/mlops.png" width="100%" alt="MLOps Project" /></a>
+<a href="https://github.com/MLOPs-Kelompok-6/MLOPs_Kelompok_06"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/mlops.png" width="100%" alt="MLOps Project" /></a>
 
-<h3><a href="https://github.com/AkeylaFairuzShafi25/MLOps">06. MLOps</a></h3>
+<h3><a href="https://github.com/MLOPs-Kelompok-6/MLOPs_Kelompok_06">06. MLOps</a></h3>
 
 An academic project exploring machine learning operations and related development workflows.
 
@@ -276,7 +276,7 @@ An academic project exploring machine learning operations and related developmen
 
 Python · Machine Learning · MLOps
 
-<a href="https://github.com/AkeylaFairuzShafi25/MLOps"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
+<a href="https://github.com/MLOPs-Kelompok-6/MLOPs_Kelompok_06"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
 </td>
 </tr>
