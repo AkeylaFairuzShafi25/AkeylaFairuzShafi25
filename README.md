@@ -41,7 +41,8 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 </td>
 <td width="50%" align="right">
 
-<img src="https://skillicons.dev/icons?i=python,r" />
+<img src="./assets/badges/icon-python.svg" width="48" alt="python" />
+<img src="./assets/badges/icon-r.svg" width="48" alt="r" />
 
 </td>
 </tr>
@@ -85,7 +86,7 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 </td>
 <td width="50%" align="right">
 
-<img src="https://skillicons.dev/icons?i=pytorch" />
+<img src="./assets/badges/icon-pytorch.svg" width="48" alt="pytorch" />
 
 </td>
 </tr>
@@ -98,7 +99,8 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 </td>
 <td width="50%" align="right">
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+<img src="./assets/badges/icon-mongodb.svg" width="48" alt="mongodb" />
+<img src="./assets/badges/icon-mysql.svg" width="48" alt="mysql" />
 <img src="./assets/badges/dbeaver.svg" alt="DBeaver" />
 <img src="./assets/badges/xampp.svg" alt="XAMPP" />
 
@@ -128,7 +130,11 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 </td>
 <td width="50%" align="right">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
+<img src="./assets/badges/icon-git.svg" width="48" alt="git" />
+<img src="./assets/badges/icon-github.svg" width="48" alt="github" />
+<img src="./assets/badges/icon-vscode.svg" width="48" alt="vscode" />
+<img src="./assets/badges/icon-docker.svg" width="48" alt="docker" />
+<img src="./assets/badges/icon-jupyter.svg" width="48" alt="jupyter" />
 <img src="./assets/badges/google-colab.svg" alt="Google Colab" />
 
 </td>
@@ -309,13 +315,12 @@ Explore other repositories, experiments, and academic projects on my GitHub prof
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AkeylaFairuzShafi25&show_icons=true&hide_border=true&bg_color=071B2C&title_color=50BFC0&icon_color=50BFC0&text_color=EAF8FF" />
+<img width="49%" src="./profile/stats.svg" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkeylaFairuzShafi25&layout=compact&hide_border=true&bg_color=071B2C&title_color=50BFC0&text_color=EAF8FF" />
+<img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=AkeylaFairuzShafi25&hide_border=true&background=071B2C&ring=50BFC0&fire=50BFC0&currStreakLabel=50BFC0&sideLabels=EAF8FF&dates=9ABAC7" />
 
 </div>
 
