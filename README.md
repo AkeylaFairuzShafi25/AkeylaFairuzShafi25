@@ -1,12 +1,13 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:071B2C,45:123B50,75:176B78,100:50BFC0&text=Akeyla%20Fairuz%20Shafi&fontColor=EAF8FF&fontSize=42&fontAlignY=42&desc=DATA%20SCIENCE%20UNDERGRADUATE&descSize=15&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10100F,30:12372A,65:3A185B,100:C5A35A&text=Akeyla%20Fairuz%20Shafi&fontColor=F4F0E8&fontSize=42&fontAlignY=40&desc=Data%20Science%20Enthusiast&descSize=18&descAlignY=60&animation=twinkling" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=50BFC0&center=true&vCenter=true&width=650&lines=Machine+Learning+%7C+Computer+Vision;Data+Analytics+%7C+Deep+Learning;Exploring+the+Depths+of+Data;Learning.+Experimenting.+Building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=C5A35A&center=true&vCenter=true&width=650&lines=Machine+Learning+%7C+Computer+Vision;Data+Analytics+%7C+Deep+Learning;Exploring+the+Depths+of+Data;Learning.+Experimenting.+Building." alt="Typing SVG" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=AkeylaFairuzShafi25&style=for-the-badge&color=176B78&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=AkeylaFairuzShafi25&style=for-the-badge&color=3A185B&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -32,57 +33,108 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 
 ## TOOLS & TECHNOLOGIES
 
-### Programming Languages
+<table>
+<tr>
+<td width="50%" valign="middle">
 
-<p>
+**Programming Languages**
+
+</td>
+<td width="50%" align="right">
+
 <img src="https://skillicons.dev/icons?i=python,r" />
-</p>
 
-### Data Analysis & Processing
+</td>
+</tr>
 
-<p>
+<tr>
+<td width="50%" valign="middle">
+
+**Data Analysis & Processing**
+
+</td>
+<td width="50%" align="right">
+
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
 <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=RStudio&logoColor=white" />
-</p>
 
-### Machine Learning & Computer Vision
+</td>
+</tr>
 
-<p>
+<tr>
+<td width="50%" valign="middle">
+
+**Machine Learning & Computer Vision**
+
+</td>
+<td width="50%" align="right">
+
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-</p>
 
-### Deep Learning
+</td>
+</tr>
 
-<p>
+<tr>
+<td width="50%" valign="middle">
+
+**Deep Learning**
+
+</td>
+<td width="50%" align="right">
+
 <img src="https://skillicons.dev/icons?i=pytorch" />
-</p>
 
-### Database Management
+</td>
+</tr>
 
-<p>
+<tr>
+<td width="50%" valign="middle">
+
+**Database Management**
+
+</td>
+<td width="50%" align="right">
+
 <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 <img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" />
 <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" />
-</p>
 
-### Data Visualization & Application Development
+</td>
+</tr>
 
-<p>
+<tr>
+<td width="50%" valign="middle">
+
+**Data Visualization & Application Development**
+
+</td>
+<td width="50%" align="right">
+
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
 <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-</p>
 
-### Development Environment & Tools
+</td>
+</tr>
 
-<p>
+<tr>
+<td width="50%" valign="middle">
+
+**Development Environment & Tools**
+
+</td>
+<td width="50%" align="right">
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
 <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
-</p>
+
+</td>
+</tr>
+</table>
 
 ### Methods & Techniques
 
@@ -106,7 +158,7 @@ Selected projects from academic work and practical exploration in Data Science a
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/wood-classification.png" width="100%" alt="Wood Species Classification" />
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/wood-classification.png" width="100%" alt="Wood Species Classification" />
 
 ### 01. Wood Species Classification
 
@@ -124,7 +176,10 @@ Python · OpenCV · LBP · SVM · Scikit-learn · Streamlit
 [![Live App](https://img.shields.io/badge/LIVE%20DASHBOARD-123B50?style=for-the-badge&logo=streamlit&logoColor=white)](https://dashboard-kayu-lbp.streamlit.app/)
 
 </td>
+
 <td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/posture-classification.png" width="100%" alt="Posture Classification" />
 
 ### 02. Posture Classification
 
@@ -145,7 +200,7 @@ Python · PyTorch · Transformer · Random Forest
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/ckd-feature-selection.jpg" width="100%" alt="CKD Feature Selection" />
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/ckd-feature-selection.jpg" width="100%" alt="CKD Feature Selection" />
 
 ### 03. CKD Feature Selection
 
@@ -163,19 +218,20 @@ Python · Binary ABC · KNN · Scikit-learn · Nested Cross-Validation
 [![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/babc-ckd-feature-selection)
 
 </td>
+
 <td width="50%" valign="top">
 
-### Project Focus
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/railway-forecasting.png" width="100%" alt="Railway Forecasting" />
 
-My projects explore different applications of data science, from traditional machine learning and statistical methods to deep learning and optimization techniques.
+### 04. Time Series Railway Forecasting
 
-**Key Areas**
+A time series modeling project exploring forecasting techniques for railway-related data.
 
-- Image Processing
-- Predictive Modeling
-- Feature Engineering
-- Statistical Learning
-- Model Evaluation
+**Tools & Methods**
+
+Python · Time Series Analysis · Forecasting
+
+[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Time-Series-Railway-Forecasting-Model)
 
 </td>
 </tr>
@@ -189,24 +245,33 @@ My projects explore different applications of data science, from traditional mac
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/railway-forecasting.png" width="100%" alt="Railway Forecasting" />
-
-### 04. Time Series Railway Forecasting
-
-A time series modeling project exploring forecasting techniques for railway-related data.
-
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Time-Series-Railway-Forecasting-Model)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./assets/student-mobility.png" width="100%" alt="Student Mobility Markov Chain" />
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/student-mobility.png" width="100%" alt="Student Mobility Markov Chain" />
 
 ### 05. Student Mobility — Markov Chain
 
 A stochastic modeling project applying Markov Chain concepts to explore student mobility and transition patterns.
 
+**Tools & Methods**
+
+R · Markov Chain · Stochastic Modeling
+
 [![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Student-Mobility-Markov-Chain-Stochastic)
+
+</td>
+
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/mlops.png" width="100%" alt="MLOps Project" />
+
+### 06. MLOps
+
+An academic project exploring machine learning operations and related development workflows.
+
+**Tools & Methods**
+
+Python · Machine Learning · MLOps
+
+[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/MLOps)
 
 </td>
 </tr>
@@ -214,24 +279,26 @@ A stochastic modeling project applying Markov Chain concepts to explore student 
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/mlops.png" width="100%" alt="MLOps Project" />
-
-### 06. MLOps
-
-An academic project exploring machine learning operations and related development workflows.
-
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/MLOps)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./assets/gui-development.png" width="100%" alt="GUI Development" />
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/gui-development.png" width="100%" alt="GUI Development" />
 
 ### 07. GUI Development
 
 An application development project focused on building a graphical user interface through collaborative academic work.
 
+**Tools & Methods**
+
+Python · GUI Development
+
 [![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Kelompok-3-TUBES-MEMBUAT-GUI-)
+
+</td>
+<td width="50%" valign="top">
+
+### More on GitHub
+
+Explore other repositories, experiments, and academic projects on my GitHub profile.
+
+[![GitHub](https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-3A185B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25?tab=repositories)
 
 </td>
 </tr>
