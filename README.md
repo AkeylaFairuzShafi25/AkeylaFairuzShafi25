@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:10100F,30:12372A,65:3A185B,100:C5A35A&text=Akeyla%20Fairuz%20Shafi&fontColor=F4F0E8&fontSize=42&fontAlignY=40&desc=Data%20Science%20Enthusiast&descSize=18&descAlignY=60&animation=twinkling" width="100%" />
+<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/banner.svg" width="100%" alt="Akeyla Fairuz Shafi, Data Science Enthusiast" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=C5A35A&center=true&vCenter=true&width=650&lines=Machine+Learning+%7C+Computer+Vision;Data+Analytics+%7C+Deep+Learning;Exploring+the+Depths+of+Data;Learning.+Experimenting.+Building." alt="Typing SVG" />
 
