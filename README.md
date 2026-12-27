@@ -299,6 +299,24 @@ Python · GUI Development
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/AkeylaFairuzShafi25/Kelompok-23_SDG-12_Tugas-Besar-ABD"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/abd.jpeg" width="100%" alt="GHG Emissions Analysis" /></a>
+
+<h3><a href="https://github.com/AkeylaFairuzShafi25/Kelompok-23_SDG-12_Tugas-Besar-ABD">08. Industrial GHG Emissions Analysis</a></h3>
+
+A collaborative Big Data project (SDG 12) analyzing EPA GHGRP industrial emissions data from 2014 to 2023 using a Medallion architecture (Bronze, Silver, Gold), with K-Means and DBSCAN clustering and a Pandas vs PySpark comparison.
+
+**Tools & Methods**
+
+Python · PySpark · Pandas · Scikit-learn · K-Means · DBSCAN
+
+<a href="https://github.com/AkeylaFairuzShafi25/Kelompok-23_SDG-12_Tugas-Besar-ABD"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center" valign="top">
+
 ### More on GitHub
 
 Explore other repositories, experiments, and academic projects on my GitHub profile.
