@@ -54,11 +54,11 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 </td>
 <td width="50%" align="right">
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
-<img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=RStudio&logoColor=white" />
+<img src="./assets/badges/pandas.svg" alt="Pandas" />
+<img src="./assets/badges/numpy.svg" alt="NumPy" />
+<img src="./assets/badges/matplotlib.svg" alt="Matplotlib" />
+<img src="./assets/badges/seaborn.svg" alt="Seaborn" />
+<img src="./assets/badges/rstudio.svg" alt="RStudio" />
 
 </td>
 </tr>
@@ -71,8 +71,8 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 </td>
 <td width="50%" align="right">
 
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+<img src="./assets/badges/scikit-learn.svg" alt="Scikit-learn" />
+<img src="./assets/badges/opencv.svg" alt="OpenCV" />
 
 </td>
 </tr>
@@ -99,8 +99,8 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 <td width="50%" align="right">
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-<img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" />
-<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" />
+<img src="./assets/badges/dbeaver.svg" alt="DBeaver" />
+<img src="./assets/badges/xampp.svg" alt="XAMPP" />
 
 </td>
 </tr>
@@ -113,9 +113,9 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 </td>
 <td width="50%" align="right">
 
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="./assets/badges/power-bi.svg" alt="Power BI" />
+<img src="./assets/badges/tableau.svg" alt="Tableau" />
+<img src="./assets/badges/streamlit.svg" alt="Streamlit" />
 
 </td>
 </tr>
@@ -129,7 +129,7 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 <td width="50%" align="right">
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
+<img src="./assets/badges/google-colab.svg" alt="Google Colab" />
 
 </td>
 </tr>
@@ -138,13 +138,13 @@ I enjoy exploring how data and intelligent systems can be applied to solve pract
 ### Methods & Techniques
 
 <p>
-<img src="https://img.shields.io/badge/Local%20Binary%20Patterns-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/Support%20Vector%20Machine-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/Random%20Forest-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/Transformer-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/Feature%20Selection-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/Time%20Series%20Analysis-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/Markov%20Chain-176B78?style=flat-square" />
+<img src="./assets/badges/local-binary-patterns.svg" alt="Local Binary Patterns" />
+<img src="./assets/badges/support-vector-machine.svg" alt="Support Vector Machine" />
+<img src="./assets/badges/random-forest.svg" alt="Random Forest" />
+<img src="./assets/badges/transformer.svg" alt="Transformer" />
+<img src="./assets/badges/feature-selection.svg" alt="Feature Selection" />
+<img src="./assets/badges/time-series-analysis.svg" alt="Time Series Analysis" />
+<img src="./assets/badges/markov-chain.svg" alt="Markov Chain" />
 </p>
 
 ---
@@ -157,12 +157,12 @@ Selected projects from academic work and practical exploration in Data Science a
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/wood-classification.png" width="100%" alt="Wood Species Classification" />
+<a href="https://github.com/AkeylaFairuzShafi25/Robust-Wood-Species-Classification-Using-Local-Binary-Patterns-and-Support-Vector-Machines"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/wood-classification.png" width="100%" alt="Wood Species Classification" /></a>
 
-### 01. Wood Species Classification
+<h3><a href="https://github.com/AkeylaFairuzShafi25/Robust-Wood-Species-Classification-Using-Local-Binary-Patterns-and-Support-Vector-Machines">01. Wood Species Classification</a></h3>
 
-<img src="https://img.shields.io/badge/COMPUTER%20VISION-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/LBP%20%2B%20SVM-50BFC0?style=flat-square" />
+<img src="./assets/badges/computer-vision.svg" alt="COMPUTER VISION" />
+<img src="./assets/badges/lbp-svm.svg" alt="LBP + SVM" />
 
 A wood species classification project using Local Binary Patterns (LBP) for feature extraction and Support Vector Machine (SVM) for classification, including robustness evaluation under image variations.
 
@@ -170,20 +170,20 @@ A wood species classification project using Local Binary Patterns (LBP) for feat
 
 Python · OpenCV · LBP · SVM · Scikit-learn · Streamlit
 
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Robust-Wood-Species-Classification-Using-Local-Binary-Patterns-and-Support-Vector-Machines)
+<a href="https://github.com/AkeylaFairuzShafi25/Robust-Wood-Species-Classification-Using-Local-Binary-Patterns-and-Support-Vector-Machines"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
-[![Live App](https://img.shields.io/badge/LIVE%20DASHBOARD-123B50?style=for-the-badge&logo=streamlit&logoColor=white)](https://dashboard-kayu-lbp.streamlit.app/)
+<a href="https://dashboard-kayu-lbp.streamlit.app/"><img src="./assets/badges/live-dashboard.svg" alt="Live Dashboard" /></a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/posture-classification.png" width="100%" alt="Posture Classification" />
+<a href="https://github.com/ibraazzz/deeplearning_capstone_kelompok5"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/posture-classification.png" width="100%" alt="Posture Classification" /></a>
 
-### 02. Posture Classification
+<h3><a href="https://github.com/ibraazzz/deeplearning_capstone_kelompok5">02. Posture Classification</a></h3>
 
-<img src="https://img.shields.io/badge/DEEP%20LEARNING-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/TRANSFORMER%20%2B%20RF-50BFC0?style=flat-square" />
+<img src="./assets/badges/deep-learning.svg" alt="DEEP LEARNING" />
+<img src="./assets/badges/transformer-rf.svg" alt="TRANSFORMER + RF" />
 
 A collaborative project exploring sitting posture classification using machine learning and deep learning approaches. The project includes Transformer-based classification and Random Forest as a comparative model.
 
@@ -191,7 +191,7 @@ A collaborative project exploring sitting posture classification using machine l
 
 Python · PyTorch · Transformer · Random Forest
 
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ibraazzz/deeplearning_capstone_kelompok5)
+<a href="https://github.com/ibraazzz/deeplearning_capstone_kelompok5"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
 </td>
 </tr>
@@ -199,12 +199,12 @@ Python · PyTorch · Transformer · Random Forest
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/ckd-feature-selection.jpg" width="100%" alt="CKD Feature Selection" />
+<a href="https://github.com/AkeylaFairuzShafi25/babc-ckd-feature-selection"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/ckd-feature-selection.jpg" width="100%" alt="CKD Feature Selection" /></a>
 
-### 03. CKD Feature Selection
+<h3><a href="https://github.com/AkeylaFairuzShafi25/babc-ckd-feature-selection">03. CKD Feature Selection</a></h3>
 
-<img src="https://img.shields.io/badge/SWARM%20INTELLIGENCE-176B78?style=flat-square" />
-<img src="https://img.shields.io/badge/BINARY%20ABC%20%2B%20KNN-50BFC0?style=flat-square" />
+<img src="./assets/badges/swarm-intelligence.svg" alt="SWARM INTELLIGENCE" />
+<img src="./assets/badges/binary-abc-knn.svg" alt="BINARY ABC + KNN" />
 
 A feature selection experiment for Chronic Kidney Disease (CKD) classification using Binary Artificial Bee Colony (ABC) as a wrapper-based optimization method with K-Nearest Neighbors (KNN).
 
@@ -214,15 +214,15 @@ The project explores feature dimensionality reduction and classification perform
 
 Python · Binary ABC · KNN · Scikit-learn · Nested Cross-Validation
 
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/babc-ckd-feature-selection)
+<a href="https://github.com/AkeylaFairuzShafi25/babc-ckd-feature-selection"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/railway-forecasting.png" width="100%" alt="Railway Forecasting" />
+<a href="https://github.com/AkeylaFairuzShafi25/Time-Series-Railway-Forecasting-Model"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/railway-forecasting.png" width="100%" alt="Railway Forecasting" /></a>
 
-### 04. Time Series Railway Forecasting
+<h3><a href="https://github.com/AkeylaFairuzShafi25/Time-Series-Railway-Forecasting-Model">04. Time Series Railway Forecasting</a></h3>
 
 A time series modeling project exploring forecasting techniques for railway-related data.
 
@@ -230,7 +230,7 @@ A time series modeling project exploring forecasting techniques for railway-rela
 
 Python · Time Series Analysis · Forecasting
 
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Time-Series-Railway-Forecasting-Model)
+<a href="https://github.com/AkeylaFairuzShafi25/Time-Series-Railway-Forecasting-Model"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
 </td>
 </tr>
@@ -244,9 +244,9 @@ Python · Time Series Analysis · Forecasting
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/student-mobility.png" width="100%" alt="Student Mobility Markov Chain" />
+<a href="https://github.com/AkeylaFairuzShafi25/Student-Mobility-Markov-Chain-Stochastic"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/student-mobility.png" width="100%" alt="Student Mobility Markov Chain" /></a>
 
-### 05. Student Mobility — Markov Chain
+<h3><a href="https://github.com/AkeylaFairuzShafi25/Student-Mobility-Markov-Chain-Stochastic">05. Student Mobility — Markov Chain</a></h3>
 
 A stochastic modeling project applying Markov Chain concepts to explore student mobility and transition patterns.
 
@@ -254,15 +254,15 @@ A stochastic modeling project applying Markov Chain concepts to explore student 
 
 R · Markov Chain · Stochastic Modeling
 
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Student-Mobility-Markov-Chain-Stochastic)
+<a href="https://github.com/AkeylaFairuzShafi25/Student-Mobility-Markov-Chain-Stochastic"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/mlops.png" width="100%" alt="MLOps Project" />
+<a href="https://github.com/AkeylaFairuzShafi25/MLOps"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/mlops.png" width="100%" alt="MLOps Project" /></a>
 
-### 06. MLOps
+<h3><a href="https://github.com/AkeylaFairuzShafi25/MLOps">06. MLOps</a></h3>
 
 An academic project exploring machine learning operations and related development workflows.
 
@@ -270,7 +270,7 @@ An academic project exploring machine learning operations and related developmen
 
 Python · Machine Learning · MLOps
 
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/MLOps)
+<a href="https://github.com/AkeylaFairuzShafi25/MLOps"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
 </td>
 </tr>
@@ -278,9 +278,9 @@ Python · Machine Learning · MLOps
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/gui-development.png" width="100%" alt="GUI Development" />
+<a href="https://github.com/AkeylaFairuzShafi25/Kelompok-3-TUBES-MEMBUAT-GUI-"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/gui-development.png" width="100%" alt="GUI Development" /></a>
 
-### 07. GUI Development
+<h3><a href="https://github.com/AkeylaFairuzShafi25/Kelompok-3-TUBES-MEMBUAT-GUI-">07. GUI Development</a></h3>
 
 An application development project focused on building a graphical user interface through collaborative academic work.
 
@@ -288,7 +288,7 @@ An application development project focused on building a graphical user interfac
 
 Python · GUI Development
 
-[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-176B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Kelompok-3-TUBES-MEMBUAT-GUI-)
+<a href="https://github.com/AkeylaFairuzShafi25/Kelompok-3-TUBES-MEMBUAT-GUI-"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -297,7 +297,7 @@ Python · GUI Development
 
 Explore other repositories, experiments, and academic projects on my GitHub profile.
 
-[![GitHub](https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-3A185B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25?tab=repositories)
+<a href="https://github.com/AkeylaFairuzShafi25?tab=repositories"><img src="./assets/badges/explore-all-repositories.svg" alt="Explore All Repositories" /></a>
 
 </td>
 </tr>
@@ -339,8 +339,7 @@ Explore other repositories, experiments, and academic projects on my GitHub prof
 
 <div align="center">
 
-<a href="https://github.com/AkeylaFairuzShafi25">
-<img src="https://img.shields.io/badge/GitHub-Connect-123B50?style=for-the-badge&logo=github&logoColor=50BFC0" />
+<a href="https://github.com/AkeylaFairuzShafi25"><img src="./assets/badges/connect-on-github.svg" alt="Connect on GitHub" />
 </a>
 
 <br/><br/>
