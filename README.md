@@ -1,164 +1,205 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0B132B,50:123C55,100:00BFA6&text=Akeyla%20Fairuz%20Shafi&fontColor=FFFFFF&fontSize=42&fontAlignY=43&desc=DATA%20SCIENCE%20%7C%20DATA%20ENTHUSIAST&descSize=15&descAlignY=63&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:0B132B,50:123C55,100:00BFA6&text=Akeyla%20Fairuz%20Shafi&fontColor=FFFFFF&fontSize=42&fontAlignY=43&desc=DATA%20SCIENCE%20UNDERGRADUATE&descSize=15&descAlignY=63&animation=fadeIn" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=600&lines=Machine+Learning+%7C+Computer+Vision;Data+Analytics+%7C+Deep+Learning;Turning+Data+into+Meaningful+Insights;Learning.+Experimenting.+Building." alt="Typing SVG" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=600&lines=Exploring+the+World+of+Data+Science;Turning+Data+into+Meaningful+Insights;Building+Data-Driven+Solutions;Learning.+Experimenting.+Building." alt="Typing SVG" />
-
-<br/>
-
-<a href="https://github.com/AkeylaFairuzShafi25">
-<img src="https://img.shields.io/badge/GitHub-Profile-101B29?style=for-the-badge&logo=github&logoColor=00BFA6" />
-</a>
 <img src="https://komarev.com/ghpvc/?username=AkeylaFairuzShafi25&style=for-the-badge&color=123C55&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20ABOUT%20ME-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
+## ◈ ABOUT
 
-I'm an undergraduate Data Science student at **Institut Teknologi Sumatera (ITERA)**, interested in exploring data-driven solutions through statistical methods, machine learning, and intelligent applications.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-My interests and areas of exploration include:
+### Who I Am
 
-- **Machine Learning** — Classification, prediction, feature engineering, and model evaluation.
-- **Statistics** — Statistical analysis, hypothesis testing, and statistical computing.
-- **Computer Vision** — Image processing, feature extraction, and image classification.
-- **Data Analytics** — Data cleaning, exploratory data analysis, and insight discovery.
-- **Deep Learning** — Neural networks and deep learning architectures.
-- **Dashboard Development** — Interactive dashboards and data-driven applications.
+I'm an undergraduate **Data Science student at Institut Teknologi Sumatera (ITERA)** with an interest in developing data-driven solutions through statistical methods, machine learning, and intelligent applications.
 
-I enjoy exploring different stages of the data science workflow, from data preprocessing and analysis to model development, evaluation, visualization, and deployment.
+I enjoy exploring different stages of the data science workflow — from data preprocessing and exploratory analysis to model development, evaluation, visualization, and deployment.
 
-My goal is to continuously develop practical skills and build meaningful projects through experimentation and collaboration.
+**Currently focused on:**
+- Machine Learning & Deep Learning
+- Computer Vision & Image Processing
+- Statistical Analysis
+- Data Analytics & Visualization
+- Interactive Dashboard Development
+
+</td>
+<td width="42%" valign="top">
+
+### Areas of Interest
+
+<img src="https://img.shields.io/badge/Machine%20Learning-123C55?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Computer%20Vision-123C55?style=for-the-badge&logo=opencv&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Data%20Analytics-123C55?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Deep%20Learning-123C55?style=for-the-badge&logo=pytorch&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Statistics-123C55?style=for-the-badge&logo=r&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Dashboard%20Development-123C55?style=for-the-badge&logo=streamlit&logoColor=white" />
+
+</td>
+</tr>
+</table>
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20TECH%20STACK-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
+## ◈ TECH STACK
 
-### Programming Languages
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,r" />
-</p>
+### Programming & Data
 
-### Data Analysis & Statistics
+<img src="https://skillicons.dev/icons?i=python,r" />
 
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
-  <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
+<img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white" />
 
-### Machine Learning & Computer Vision
+### Machine Learning & CV
 
-<p>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/LBP-Feature%20Extraction-123C55?style=flat-square" />
-  <img src="https://img.shields.io/badge/SVM-Classification-123C55?style=flat-square" />
-  <img src="https://img.shields.io/badge/Random%20Forest-Model-123C55?style=flat-square" />
-  <img src="https://img.shields.io/badge/Scikit--image-Image%20Processing-123C55?style=flat-square" />
-</p>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/LBP-Feature%20Extraction-123C55?style=flat-square" />
+<img src="https://img.shields.io/badge/SVM-Classification-123C55?style=flat-square" />
+<img src="https://img.shields.io/badge/Random%20Forest-Model-123C55?style=flat-square" />
 
 ### Deep Learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch" />
-  <img src="https://img.shields.io/badge/Transformer-Architecture-123C55?style=flat-square" />
-</p>
+<img src="https://skillicons.dev/icons?i=pytorch" />
+<img src="https://img.shields.io/badge/Transformer-Architecture-123C55?style=flat-square" />
+
+</td>
+<td width="50%" valign="top">
 
 ### Database Management
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-  <img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 
-### Data Visualization & Dashboard
+<img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" />
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" />
 
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-</p>
+### Visualization & Dashboard
 
-### Development & Deployment
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
-</p>
+### Development & Tools
 
----
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,jupyter" />
 
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20CURRENTLY%20EXPLORING-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
 
-<p>
-  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-123C55?style=flat-square" />
-  <img src="https://img.shields.io/badge/Advanced-Computer%20Vision-123C55?style=flat-square" />
-  <img src="https://img.shields.io/badge/Model-Optimization-123C55?style=flat-square" />
-</p>
+</td>
+</tr>
+</table>
 
-- Exploring object detection with YOLO.
-- Learning advanced computer vision techniques.
-- Experimenting with model optimization and evaluation.
-- Exploring practical applications of AI and machine learning.
+### Currently Exploring
+
+<img src="https://img.shields.io/badge/YOLO-Object%20Detection-123C55?style=flat-square" />
+<img src="https://img.shields.io/badge/Advanced-Computer%20Vision-123C55?style=flat-square" />
+<img src="https://img.shields.io/badge/Model-Optimization-123C55?style=flat-square" />
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20FEATURED%20PROJECTS-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
+## ◈ FEATURED PROJECTS
 
-### ◈ 01 — Robust Wood Species Classification
+Selected projects from my learning journey and academic work.
 
-**Computer Vision | LBP Feature Extraction | Support Vector Machine**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A computer vision project focused on wood species classification using Local Binary Patterns (LBP) for feature extraction and Support Vector Machine (SVM) for classification, including robustness evaluation under image variations.
+### 01. Wood Species Classification
 
-**Tech:** Python · OpenCV · LBP · SVM · Scikit-learn · Streamlit
+<img src="https://img.shields.io/badge/COMPUTER%20VISION-123C55?style=flat-square" />
+<img src="https://img.shields.io/badge/LBP%20%2B%20SVM-00BFA6?style=flat-square" />
 
-<p>
-  <a href="https://github.com/AkeylaFairuzShafi25/Robust-Wood-Species-Classification-Using-Local-Binary-Patterns-and-Support-Vector-Machines">
-    <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00BFA6?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://dashboard-kayu-lbp.streamlit.app/">
-    <img src="https://img.shields.io/badge/LIVE%20DASHBOARD-123C55?style=for-the-badge&logo=streamlit&logoColor=white" />
-  </a>
-</p>
+A computer vision project for wood species classification using Local Binary Patterns (LBP) for feature extraction and Support Vector Machine (SVM) for classification, including robustness evaluation under image variations.
 
-### ◈ 02 — Deep Learning: Posture Classification
+**Tech Stack**
 
-**Deep Learning | Transformer | Random Forest**
+Python · OpenCV · LBP · SVM · Scikit-learn · Streamlit
+
+[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-00BFA6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/Robust-Wood-Species-Classification-Using-Local-Binary-Patterns-and-Support-Vector-Machines)
+
+[![Live App](https://img.shields.io/badge/LIVE%20DASHBOARD-123C55?style=for-the-badge&logo=streamlit&logoColor=white)](https://dashboard-kayu-lbp.streamlit.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 02. Posture Classification
+
+<img src="https://img.shields.io/badge/DEEP%20LEARNING-123C55?style=flat-square" />
+<img src="https://img.shields.io/badge/TRANSFORMER%20%2B%20RF-00BFA6?style=flat-square" />
 
 A collaborative project exploring sitting posture classification using machine learning and deep learning approaches, including Transformer architecture and Random Forest.
 
-**Tech:** Python · PyTorch · Transformer · Random Forest
+**Tech Stack**
 
-<p>
-  <a href="https://github.com/ibraazzz/deeplearning_capstone_kelompok5">
-    <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-00BFA6?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+Python · PyTorch · Transformer · Random Forest
+
+[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-00BFA6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ibraazzz/deeplearning_capstone_kelompok5)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03. CKD Feature Selection
+
+<img src="https://img.shields.io/badge/SWARM%20INTELLIGENCE-123C55?style=flat-square" />
+<img src="https://img.shields.io/badge/BINARY%20ABC%20%2B%20KNN-00BFA6?style=flat-square" />
+
+A feature selection experiment for Chronic Kidney Disease (CKD) classification using Binary Artificial Bee Colony (ABC) as a wrapper-based optimization method with K-Nearest Neighbors (KNN).
+
+The project explores reducing feature dimensionality while evaluating classification performance.
+
+**Tech Stack**
+
+Python · Binary ABC · KNN · Scikit-learn · Nested Cross-Validation
+
+[![Repository](https://img.shields.io/badge/VIEW%20REPOSITORY-00BFA6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AkeylaFairuzShafi25/babc-ckd-feature-selection)
+
+</td>
+<td width="50%" valign="top">
+
+### More Projects Coming Soon
+
+<img src="https://img.shields.io/badge/IN%20PROGRESS-123C55?style=flat-square" />
+
+Continuously exploring new ideas, experimenting with different methods, and building practical data science applications.
+
+**Areas of exploration**
+
+- Machine Learning
+- Computer Vision
+- Data Analytics
+- Applied AI
+
+</td>
+</tr>
+</table>
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20GITHUB%20ANALYTICS-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
+## ◈ GITHUB ANALYTICS
 
 <div align="center">
 
@@ -174,24 +215,13 @@ A collaborative project exploring sitting posture classification using machine l
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20ACTIVITY%20GRAPH-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
+## ◈ CONTRIBUTION ACTIVITY
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AkeylaFairuzShafi25&bg_color=0B132B&color=C9D1D9&line=00BFA6&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
 
-
-</div>
-
----
-
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20CONTRIBUTION%20ACTIVITY-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
-
-<div align="center">
+<br/>
 
 <img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
@@ -199,14 +229,12 @@ A collaborative project exploring sitting posture classification using machine l
 
 ---
 
-<h2>
-  <img src="https://img.shields.io/badge/%E2%9C%A6%20LET'S%20CONNECT-0B132B?style=for-the-badge&labelColor=0B132B&color=00BFA6" />
-</h2>
+## ◈ LET'S CONNECT
 
 <div align="center">
 
 <a href="https://github.com/AkeylaFairuzShafi25">
-  <img src="https://img.shields.io/badge/GitHub-Connect-101B29?style=for-the-badge&logo=github&logoColor=00BFA6" />
+<img src="https://img.shields.io/badge/GitHub-Connect-101B29?style=for-the-badge&logo=github&logoColor=00BFA6" />
 </a>
 
 <br/><br/>
