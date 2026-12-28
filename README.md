@@ -268,13 +268,13 @@ R · Markov Chain · Stochastic Modeling
 
 <a href="https://github.com/MLOPs-Kelompok-6/MLOPs_Kelompok_06"><img src="https://raw.githubusercontent.com/AkeylaFairuzShafi25/AkeylaFairuzShafi25/main/assets/mlops.png" width="100%" alt="MLOps Project" /></a>
 
-<h3><a href="https://github.com/MLOPs-Kelompok-6/MLOPs_Kelompok_06">06. MLOps</a></h3>
+<h3><a href="https://github.com/MLOPs-Kelompok-6/MLOPs_Kelompok_06">06. Hand Gesture Recognition — End-to-End MLOps</a></h3>
 
-An academic project exploring machine learning operations and related development workflows.
+<p>An end-to-end MLOps project for a Rock-Paper-Scissors hand gesture classification system. My contribution focused on experiment tracking and model registry using MLflow, with Optuna for hyperparameter optimization.</p>
 
 **Tools & Methods**
 
-Python · Machine Learning · MLOps
+<p>Python · MLflow · Optuna · DVC · FastAPI · Streamlit · Docker · GitHub Actions</p>
 
 <a href="https://github.com/MLOPs-Kelompok-6/MLOPs_Kelompok_06"><img src="./assets/badges/view-repository.svg" alt="View Repository" /></a>
 
